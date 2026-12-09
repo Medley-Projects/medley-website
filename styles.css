@@ -351,6 +351,63 @@ h5,
   font-weight: 700;
 }
 
+/* ---------- Events ---------- */
+.card.site-card.event-card {
+  border-top: 3px solid var(--mn-accent);
+}
+
+.event-date {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 88px;
+  padding: 0.6rem 0.9rem;
+  line-height: 1.05;
+  text-align: center;
+  color: var(--mn-accent-hover);
+  background: var(--mn-accent-soft);
+  border: 1px solid rgba(234, 88, 12, 0.18);
+  border-radius: var(--mn-radius-sm);
+}
+
+.event-date-month {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.event-date-day {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--mn-ink);
+}
+
+.event-date-year {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--mn-muted);
+}
+
+.event-details li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  color: var(--mn-muted);
+}
+
+.event-details li + li {
+  margin-top: 0.45rem;
+}
+
+.event-details svg {
+  flex: 0 0 auto;
+  margin-top: 0.2rem;
+  color: var(--mn-accent);
+}
+
 /* ---------- Accordion (services) ---------- */
 .accordion.site-accordion .accordion-item {
   border: 1px solid var(--mn-border);
